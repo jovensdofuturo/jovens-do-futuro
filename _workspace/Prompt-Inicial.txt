@@ -1,0 +1,16 @@
+Este workspace refere-se exclusivamente ao projeto Sistema de Vendas.
+
+Considere apenas:
+- Arquivos presentes neste repositório
+- Decisões tomadas especificamente para este sistema
+
+Ignore:
+- Qualquer referência ao projeto Sucesso Financeiro
+- Padrões, regras ou estruturas que não estejam neste workspace
+
+Trate este projeto como isolado.
+Caso algo não esteja claro nos arquivos, pergunte antes de assumir.
+
+
+###### Para validar o Projeto Supabase Conectado
+type supabase\.temp\project-ref
